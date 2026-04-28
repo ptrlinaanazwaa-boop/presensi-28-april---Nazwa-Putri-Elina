@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<!-- Menandakan dokumen ini menggunakan HTML5 -->
+
+<html lang="id">
+<!-- Tag utama HTML dengan bahasa Indonesia -->
+
+<head>
+<!-- Bagian kepala halaman, berisi pengaturan dan link pendukung -->
+
+<meta charset="UTF-8">
+<!-- Supaya karakter huruf dan simbol tampil dengan benar -->
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Membuat tampilan menyesuaikan ukuran layar device -->
+
+<title>Data Mahasiswa</title>
+<!-- Judul halaman yang muncul di tab browser -->
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<!-- Mengambil font dari Google Fonts -->
+
+<body>
+<!-- Bagian isi halaman yang tampil di browser -->
+
+<div class="container">
+  <!-- Pembungkus utama seluruh isi halaman -->
+
+  <!-- FORM -->
+  <div class="panel">
+    <!-- Kotak/card untuk bagian form -->
+
+    <div class="panel-header">
+      <!-- Bagian atas form yang berisi judul dan ikon -->
+
+      <div class="icon">🎓</div>
+      <!-- Ikon untuk mempercantik tampilan -->
+
+      <div>
+        <h2>Form Data Mahasiswa</h2>
+        <!-- Judul form -->
+
+        <p>Isi lengkap & klik Simpan</p>
+        <!-- Teks penjelas singkat -->
+      </div>
+    </div>
+
+    <div class="form-body">
+      <!-- Bagian isi form tempat input-input berada -->
+
+      <div class="edit-mode-bar" id="editModeBar">
+        <!-- Bar notifikasi saat sedang mode edit -->
+
+        ✏️ Mode Edit — ubah data lalu klik Simpan
+        <!-- Teks informasi mode edit -->
+
+        <button class="cancel-edit" onclick="batalEdit()">✕ Batal</button>
+        <!-- Tombol untuk membatalkan mode edit dan memanggil fungsi batalEdit() -->
+      </div>
+
+      <div class="field">
+        <!-- Pembungkus satu input field -->
+
+        <label>NIM</label>
+        <!-- Label untuk input NIM -->
+
+        <input type="text" id="nim" placeholder="Contoh: 2021001234" maxlength="20">
+        <!-- Input teks untuk NIM, maksimal 20 karakter -->
+      </div>
+
+      <div class="field">
+        <!-- Pembungkus input nama -->
+
+        <label>Nama Lengkap</label>
+        <!-- Label untuk nama -->
+
+        <input type="text" id="nama" placeholder="Nama sesuai KTP">
+        <!-- Input teks untuk nama mahasiswa -->
+      </div>
+
+      <div class="field">
+        <!-- Pembungkus input alamat -->
+
+        <label>Alamat</label>
+        <!-- Label alamat -->
+
+        <textarea id="alamat" placeholder="Jalan, RT/RW, Kota..."></textarea>
+        <!-- Input teks panjang untuk alamat -->
+      </div>
+
+      <div class="field">
+        <!-- Pembungkus jenis kelamin -->
+
+        <label>Jenis Kelamin</label>
+        <!-- Label jenis kelamin -->
+
+        <div class="radio-group">
+          <!-- Grup radio button supaya pilihan tampil sejajar -->
+
+          <label class="radio-label">
+            <!-- Label untuk radio laki-laki -->
+
+            <input type="radio" name="jk" value="L"> ♂ Laki-laki
+            <!-- Radio button pilihan laki-laki -->
+          </label>
+
+          <label class="radio-label">
+            <!-- Label untuk radio perempuan -->
+
+            <input type="radio" name="jk" value="P"> ♀ Perempuan
+            <!-- Radio button pilihan perempuan -->
+          </label>
+        </div>
+      </div>
+
+      <div class="field">
+        <!-- Pembungkus tanggal lahir -->
+
+        <label>Tanggal Lahir</label>
+        <!-- Label tanggal lahir -->
+
+        <div class="date-row">
+          <!-- Baris untuk tiga dropdown tanggal, bulan, dan tahun -->
+
+          <select id="tgl"></select>
+          <!-- Dropdown tanggal -->
+
+          <select id="bln"></select>
+          <!-- Dropdown bulan -->
+
+          <select id="thn"></select>
+          <!-- Dropdown tahun -->
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <!-- Pembungkus tombol -->
+
+        <button class="btn btn-submit" onclick="simpan()">✓ Simpan Data</button>
+        <!-- Tombol untuk menyimpan data dan memanggil fungsi simpan() -->
+
+        <button class="btn btn-reset" onclick="resetForm()">↺ Reset</button>
+        <!-- Tombol untuk mengosongkan form dan memanggil fungsi resetForm() -->
+      </div>
+
+    </div>
+  </div>
+</div>
+<!-- Penutup container utama -->
